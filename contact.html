@@ -1,0 +1,85 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css" type="text/css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="./script.js" async ></script>
+    <title>meteorid</title>
+</head>
+<body>
+
+    <!--Header Section-->
+
+    <header>
+
+        <!-- Desktop Header-->
+
+        <div class="logo">
+            <p><a href="./index.html">meteorid<span>&#174</span></a></p>
+        </div>
+        
+        <nav class="desktopnav">
+            <a href="./about.html">About</a>
+            <a href="./research.html">Research</a>
+            <a href="./teaching.html">Teaching</a>
+            <a href="./contact.html">Contact</a>
+            <!-- <a href="#">Misc</a> -->
+        </nav>
+
+        <!-- Mobile Header-->
+
+        <nav class="mobilenav">
+
+            <a id="mobilelogo" href="./index.html">meteorid<span>&#174</span></a>
+
+            <a href="javascript:void(0);" class="icon" onclick="toggleNav()">
+                <i class="fa fa-bars"></i>
+            </a>
+
+            <div id="mobilelinks">
+
+                <a href="./about.html">About</a>
+                <a href="./research.html">Research</a>
+                <a href="./teaching.html">Teaching</a>
+                <a href="./contact.html">Contact</a>
+
+            </div>
+        </nav>
+
+    </header>
+
+    <!--Main Section-->
+
+    <div class="contactmain">
+
+        <div class="contacttext">
+
+            <div class="contacttitle">
+                <img src="./resources/images/contact.png" alt="">
+            </div>
+
+            <h1>Say hello!</h1>
+
+            <div class="buttons">
+                <a class="button" id="email" href="mailto:milostipanov@gmail.com" data-hovertext="milostipanov@gmail.com"><span>e-mail</span></a>
+                <a class="button" id="github" href="https://github.com/meteorid" data-hovertext="github.com/meteorid" target="_blank"><span>github</span></a>
+                <a class="button" id="linkedin" href="https://www.linkedin.com/in/dr-milos-sztipanov-5670845b/" data-hovertext="Dr. Milos Sztipanov" target="_blank"><span>linkedin</span></a>
+                <a class="button" id="researchgate" href="https://www.researchgate.net/profile/Milos-Sztipanov" data-hovertext="Dr. Milos Sztipanov" target="_blank"><span>research gate</span></a>
+            </div>
+
+        </div>
+
+        <div class="contactimg">
+            <img src="./resources/images/milos.jpg" alt="">
+        </div>
+        
+    </div>
+
+    <!--Footer Section-->
+
+    <footer>
+        <p id="year"></p>
+    </footer>
+</body>
+</html>
